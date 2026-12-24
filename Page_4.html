@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Update page title and meta description for SEO -->
+  <title>Episodes &amp; Overland Road Logs | VANquished Adventures</title>
+  <meta name="description" content="Watch full build episodes, off-grid solar tests, and boondocking road logs from North America to the Philippines." />
+  <style>
+    :root {
+      --bg: #08121e;
+      --surface: #0f2136;
+      --surface-alt: #162e4a;
+      --text: #f4f8fc;
+      --muted: #9eb5cc;
+      --red: #d4262e;
+      --red-hover: #ea333b;
+      --gold: #f5b82e;
+      --cyan: #29c5e0;
+      --green: #6cc04a;
+      --border: #1e3b5c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--cyan); }
+    header {
+      background: rgba(8, 18, 30, 0.95);
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand { font-weight: 900; font-size: 1.15rem; color: var(--text); }
+    .brand span.red { color: var(--red); }
+    .brand span.gold { color: var(--gold); }
+    nav { display: flex; gap: 1.1rem; font-size: 0.9rem; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-weight: 600; }
+    nav a.active { color: var(--cyan); border-bottom: 2px solid var(--cyan); padding-bottom: 2px; }
+    .page-header { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
+    .breadcrumb { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--cyan); margin-bottom: 1rem; }
+    .pillars {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 1rem;
+    }
+    .page-header h1 { font-size: clamp(1.8rem, 4vw, 2.75rem); line-height: 1.15; margin-bottom: 0.75rem; font-weight: 900; }
+    .page-header h1 span { color: var(--cyan); }
+    .page-header p { color: var(--muted); max-width: 700px; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .btn-primary { display: inline-block; padding: 0.8rem 1.4rem; border-radius: 8px; font-weight: 800; font-size: 0.95rem; background: var(--red); color: #fff; border: 1px solid var(--gold); }
+    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.6rem; margin-bottom: 0.4rem; font-weight: 800; }
+    .section-sub { color: var(--muted); margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cyan);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.solar { border-top-color: var(--gold); }
+    .card.diy { border-top-color: var(--red); }
+    .card.tech { border-top-color: var(--green); }
+    .card-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 800; margin-bottom: 0.5rem; color: var(--cyan); }
+    .card.solar .card-tag { color: var(--gold); }
+    .card.diy .card-tag { color: #ff6b72; }
+    .card.tech .card-tag { color: var(--green); }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.2rem; }
+    .video-embed {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      background: #050b12;
+      border: 1px solid var(--border);
+    }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    footer { border-top: 1px solid var(--border); padding: 2.25rem 1.25rem; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    .disclosure { max-width: 750px; margin: 0 auto 1rem; font-size: 0.8rem; color: #7c96b2; }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION HEADER ================= -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="red">VAN</span>quished <span class="gold">ADVENTURES</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="Page_1.html">Solar</a>
+        <a href="Page_2.html">DIY Builds</a>
+        <a href="Page_3.html">Tech</a>
+        <a href="Page_4.html" class="active">Episodes</a>
+        <a href="Page_5.html">Gear Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <div class="page-header">
+      <a href="index.html" class="breadcrumb">&larr; Back to Home Hub</a><br />
+      <div class="pillars">VIDEO ARCHIVE &bull; YOUTUBE</div>
+      <!-- EDIT: Main page headline -->
+      <h1>Episodes &amp; <span>Overland Road Logs</span></h1>
+      <p>Full-length build series, off-grid electrical deep dives, and cross-continental travel logs from @VANquishedAdventures.</p>
+      <!-- EDIT: Update link to your exact YouTube channel URL -->
+      <a href="https://youtube.com" target="_blank" rel="noopener" class="btn-primary">Subscribe on YouTube</a>
+    </div>
+
+    <!-- ================= FEATURED EPISODE EMBED ================= -->
+    <section>
+      <h2>Latest Featured Episode</h2>
+      <p class="section-sub">Swap the YouTube video ID in the iframe below to feature your newest upload.</p>
+      <div class="card solar">
+        <div class="video-embed">
+          <!-- EDIT: Replace VIDEO_ID_HERE with your actual 11-character YouTube Video ID -->
+          <iframe src="https://youtube.com" title="VANquished Adventures Featured Video" allowfullscreen></iframe>
+        </div>
+        <div>
+          <div class="card-tag">Featured Build</div>
+          <h3>3kW to 5kW 24V Hybrid Solar Inverter Upgrade</h3>
+          <p>Complete step-by-step installation, WiFi telemetry app pairing, and real load testing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EPISODE DIRECTORY ================= -->
+    <section>
+      <h2>Episode Directory</h2>
+      <p class="section-sub">Browse episodes by series.</p>
+      <div class="grid">
+        <!-- EDIT: Episode 1 -->
+        <article class="card solar">
+          <div>
+            <div class="card-tag">EP 01 &bull; Solar Series</div>
+            <h3>5kW 24V Hybrid Inverter Wiring &amp; Load Test</h3>
+            <p>Upgrading our power heart and stress-testing off-grid appliances.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube URL -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </article>
+
+        <!-- EDIT: Episode 2 -->
+        <article class="card diy">
+          <div>
+            <div class="card-tag">EP 02 &bull; Van Build</div>
+            <h3>Choosing &amp; Outfitting Our Next Rig</h3>
+            <p>Floorplan CAD layout, axle weights, and off-grid water autonomy planning.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube URL -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </article>
+
+        <!-- EDIT: Episode 3 -->
+        <article class="card tech">
+          <div>
+            <div class="card-tag">EP 03 &bull; Global Overland</div>
+            <h3>Boondocking &amp; Expat Road Logs: US to PH</h3>
+            <p>Coastal routes, remote trails, and everyday life on the road across North America and the Philippines.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube URL -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p class="disclosure">Affiliate Disclosure: Some links on this site are affiliate links (Amazon &amp; Lazada PH). At no extra cost to you, VANquished Adventures may earn a small commission that helps fund future builds and videos.</p>
+    <p>&copy; <span id="yr"></span> VANquished Adventures &bull; <a href="index.html">Return to Home</a></p>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Update page title and meta description for SEO -->
+  <title>DIY Van Builds &amp; Trail Repairs | VANquished Adventures</title>
+  <meta name="description" content="Custom campervan floorplans, plumbing, suspension upgrades, and roadside mechanical repairs from VANquished Adventures." />
+  <style>
+    :root {
+      --bg: #08121e;
+      --surface: #0f2136;
+      --surface-alt: #162e4a;
+      --text: #f4f8fc;
+      --muted: #9eb5cc;
+      --red: #d4262e;
+      --red-hover: #ea333b;
+      --gold: #f5b82e;
+      --cyan: #29c5e0;
+      --green: #6cc04a;
+      --border: #1e3b5c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--cyan); }
+    header {
+      background: rgba(8, 18, 30, 0.95);
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand { font-weight: 900; font-size: 1.15rem; color: var(--text); }
+    .brand span.red { color: var(--red); }
+    .brand span.gold { color: var(--gold); }
+    nav { display: flex; gap: 1.1rem; font-size: 0.9rem; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-weight: 600; }
+    nav a.active { color: #ff6b72; border-bottom: 2px solid var(--red); padding-bottom: 2px; }
+    .page-header { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
+    .breadcrumb { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--cyan); margin-bottom: 1rem; }
+    .pillars {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--red);
+      color: #ff6b72;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 1rem;
+    }
+    .page-header h1 { font-size: clamp(1.8rem, 4vw, 2.75rem); line-height: 1.15; margin-bottom: 0.75rem; font-weight: 900; }
+    .page-header h1 span { color: #ff6b72; }
+    .page-header p { color: var(--muted); max-width: 700px; font-size: 1.05rem; }
+    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.6rem; margin-bottom: 0.4rem; font-weight: 800; }
+    .section-sub { color: var(--muted); margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--red);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 800; margin-bottom: 0.5rem; color: #ff6b72; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.2rem; }
+    .gear-links { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    .gear-links a { font-size: 0.85rem; font-weight: 700; padding: 0.45rem 0.85rem; border-radius: 6px; background: var(--surface-alt); border: 1px solid var(--border); color: var(--gold); }
+    footer { border-top: 1px solid var(--border); padding: 2.25rem 1.25rem; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    .disclosure { max-width: 750px; margin: 0 auto 1rem; font-size: 0.8rem; color: #7c96b2; }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION HEADER ================= -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="red">VAN</span>quished <span class="gold">ADVENTURES</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="Page_1.html">Solar</a>
+        <a href="Page_2.html" class="active">DIY Builds</a>
+        <a href="Page_3.html">Tech</a>
+        <a href="Page_4.html">Episodes</a>
+        <a href="Page_5.html">Gear Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <div class="page-header">
+      <a href="index.html" class="breadcrumb">&larr; Back to Home Hub</a><br />
+      <div class="pillars">PILLAR 02 &bull; DIY &amp; MECHANICAL</div>
+      <!-- EDIT: Main page headline -->
+      <h1>Campervan Builds &amp; <span>Trail Mechanics</span></h1>
+      <!-- EDIT: Page intro summary -->
+      <p>From framing lightweight aluminum cabinets and freshwater plumbing to wrenching on suspension, brakes, and recovery gear miles from the nearest mechanic.</p>
+    </div>
+
+    <!-- ================= BUILD LOGS SECTION ================= -->
+    <section>
+      <h2>Build Logs &amp; Wrenching Guides</h2>
+      <p class="section-sub">Hands-on fabrication and field repairs.</p>
+      <div class="grid">
+        <!-- EDIT: Build Card 1 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Rig Selection</div>
+            <h3>Choosing &amp; Outfitting Our Next Rig</h3>
+            <p>Evaluating payload limits, chassis clearance, insulation strategies, and weight distribution before cutting metal.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Episode &rarr;</a>
+        </article>
+
+        <!-- EDIT: Build Card 2 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Water &amp; Plumbing</div>
+            <h3>12V Pressurized Water &amp; Filtration Setup</h3>
+            <p>PEX manifold routing, Shurflo pump accumulator tuning, and multi-stage sediment/carbon drinking water filters.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Plumbing Build &rarr;</a>
+        </article>
+
+        <!-- EDIT: Build Card 3 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Trail Repairs</div>
+            <h3>Roadside Diagnostics &amp; Recovery Kit</h3>
+            <p>Must-have tools, OBD2 troubleshooting, tire plugging, and suspension checks for rough backcountry roads.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Wrenching Log &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= DIY TOOLS & RECOVERY GEAR ================= -->
+    <section>
+      <h2>Roadside Tools &amp; Recovery Hardware</h2>
+      <p class="section-sub">The exact tools we carry in our rig's mechanical bay.</p>
+      <div class="grid">
+        <!-- EDIT: Tool 1 -->
+        <div class="card">
+          <div>
+            <div class="card-tag">Tire &amp; Air</div>
+            <h3>12V Heavy-Duty Compressor &amp; Tire Kit</h3>
+            <p>High-CFM portable air compressor with heavy-duty plug kit for airing down on sand and trails.</p>
+          </div>
+          <div class="gear-links">
+            <!-- EDIT: Paste affiliate links -->
+            <a href="https://amazon.com" target="_blank" rel="nofollow noopener">Amazon</a>
+            <a href="https://lazada.com.ph" target="_blank" rel="nofollow noopener">Lazada PH</a>
+          </div>
+        </div>
+
+        <!-- EDIT: Tool 2 -->
+        <div class="card">
+          <div>
+            <div class="card-tag">Diagnostics</div>
+            <h3>Bidirectional OBD2 Scanner &amp; Multimeter</h3>
+            <p>Read live sensor data, clear fault codes, and trace 12V/24V chassis wiring issues on the spot.</p>
+          </div>
+          <div class="gear-links">
+            <!-- EDIT: Paste affiliate links -->
+            <a href="https://amazon.com" target="_blank" rel="nofollow noopener">Amazon</a>
+            <a href="https://lazada.com.ph" target="_blank" rel="nofollow noopener">Lazada PH</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p class="disclosure">Affiliate Disclosure: Some links on this site are affiliate links (Amazon &amp; Lazada PH). At no extra cost to you, VANquished Adventures may earn a small commission that helps fund future builds and videos.</p>
+    <p>&copy; <span id="yr"></span> VANquished Adventures &bull; <a href="index.html">Return to Home</a></p>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

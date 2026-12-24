@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Update page title and meta description for SEO -->
+  <title>Off-Grid Tech &amp; Connectivity | VANquished Adventures</title>
+  <meta name="description" content="Mobile internet, Starlink, dual-SIM cellular routers, WiFi inverter telemetry, and offline GPS navigation for boondocking." />
+  <style>
+    :root {
+      --bg: #08121e;
+      --surface: #0f2136;
+      --surface-alt: #162e4a;
+      --text: #f4f8fc;
+      --muted: #9eb5cc;
+      --red: #d4262e;
+      --red-hover: #ea333b;
+      --gold: #f5b82e;
+      --cyan: #29c5e0;
+      --green: #6cc04a;
+      --border: #1e3b5c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--cyan); }
+    header {
+      background: rgba(8, 18, 30, 0.95);
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand { font-weight: 900; font-size: 1.15rem; color: var(--text); }
+    .brand span.red { color: var(--red); }
+    .brand span.gold { color: var(--gold); }
+    nav { display: flex; gap: 1.1rem; font-size: 0.9rem; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-weight: 600; }
+    nav a.active { color: var(--green); border-bottom: 2px solid var(--green); padding-bottom: 2px; }
+    .page-header { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
+    .breadcrumb { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--cyan); margin-bottom: 1rem; }
+    .pillars {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--green);
+      color: var(--green);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 1rem;
+    }
+    .page-header h1 { font-size: clamp(1.8rem, 4vw, 2.75rem); line-height: 1.15; margin-bottom: 0.75rem; font-weight: 900; }
+    .page-header h1 span { color: var(--green); }
+    .page-header p { color: var(--muted); max-width: 700px; font-size: 1.05rem; }
+    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.6rem; margin-bottom: 0.4rem; font-weight: 800; }
+    .section-sub { color: var(--muted); margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--green);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 800; margin-bottom: 0.5rem; color: var(--green); }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.2rem; }
+    .gear-links { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    .gear-links a { font-size: 0.85rem; font-weight: 700; padding: 0.45rem 0.85rem; border-radius: 6px; background: var(--surface-alt); border: 1px solid var(--border); color: var(--gold); }
+    footer { border-top: 1px solid var(--border); padding: 2.25rem 1.25rem; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    .disclosure { max-width: 750px; margin: 0 auto 1rem; font-size: 0.8rem; color: #7c96b2; }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION HEADER ================= -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="red">VAN</span>quished <span class="gold">ADVENTURES</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="Page_1.html">Solar</a>
+        <a href="Page_2.html">DIY Builds</a>
+        <a href="Page_3.html" class="active">Tech</a>
+        <a href="Page_4.html">Episodes</a>
+        <a href="Page_5.html">Gear Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <div class="page-header">
+      <a href="index.html" class="breadcrumb">&larr; Back to Home Hub</a><br />
+      <div class="pillars">PILLAR 03 &bull; OFF-GRID TECH</div>
+      <!-- EDIT: Main page headline -->
+      <h1>Mobile Internet, <span>Telemetry &amp; Maps</span></h1>
+      <!-- EDIT: Page intro summary -->
+      <p>How we stay online, monitor our solar and battery systems remotely, and navigate remote trails across North America and the Philippines.</p>
+    </div>
+
+    <!-- ================= TECH SETUPS SECTION ================= -->
+    <section>
+      <h2>Connectivity &amp; Monitoring Architecture</h2>
+      <p class="section-sub">Redundant internet and smart van telemetry.</p>
+      <div class="grid">
+        <!-- EDIT: Tech Card 1 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Remote Internet</div>
+            <h3>Starlink + Dual-SIM 5G Failover</h3>
+            <p>Combining 12V-converted Starlink with local dual-SIM cellular routers for uninterrupted uploads anywhere.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Tech Breakdown &rarr;</a>
+        </article>
+
+        <!-- EDIT: Tech Card 2 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Inverter Telemetry</div>
+            <h3>WiFi Solar &amp; Battery Cloud Monitoring</h3>
+            <p>Tracking live PV wattage, battery voltage, and temperature alerts from anywhere in the world via smartphone.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Setup Guide &rarr;</a>
+        </article>
+
+        <!-- EDIT: Tech Card 3 -->
+        <article class="card">
+          <div>
+            <div class="card-tag">Navigation &amp; Security</div>
+            <h3>Offline GPS Maps &amp; 360° Perimeter Cams</h3>
+            <p>Downloading topographic trail layers before losing signal plus low-power 12V security cameras for stealth camping.</p>
+          </div>
+          <!-- EDIT: Replace href with YouTube link -->
+          <a href="https://youtube.com" target="_blank" rel="noopener">Watch Routing Setup &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TECH HARDWARE SECTION ================= -->
+    <section>
+      <h2>Tested Off-Grid Tech Hardware</h2>
+      <p class="section-sub">Routers, antennas, and 12V power converters in our tech rack.</p>
+      <div class="grid">
+        <!-- EDIT: Tech Gear 1 -->
+        <div class="card">
+          <div>
+            <div class="card-tag">Networking</div>
+            <h3>Industrial Dual-SIM 4G/5G Mobile Router</h3>
+            <p>12V direct-wired router with external MIMO roof antenna ports and automatic carrier failover.</p>
+          </div>
+          <div class="gear-links">
+            <!-- EDIT: Paste affiliate links -->
+            <a href="https://amazon.com" target="_blank" rel="nofollow noopener">Amazon</a>
+            <a href="https://lazada.com.ph" target="_blank" rel="nofollow noopener">Lazada PH</a>
+          </div>
+        </div>
+
+        <!-- EDIT: Tech Gear 2 -->
+        <div class="card">
+          <div>
+            <div class="card-tag">Power Conversion</div>
+            <h3>12V/24V to 48V PoE Injector &amp; DC Step-Up</h3>
+            <p>Run Starlink and networking gear directly off your DC battery bank without inverter idle losses.</p>
+          </div>
+          <div class="gear-links">
+            <!-- EDIT: Paste affiliate links -->
+            <a href="https://amazon.com" target="_blank" rel="nofollow noopener">Amazon</a>
+            <a href="https://lazada.com.ph" target="_blank" rel="nofollow noopener">Lazada PH</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p class="disclosure">Affiliate Disclosure: Some links on this site are affiliate links (Amazon &amp; Lazada PH). At no extra cost to you, VANquished Adventures may earn a small commission that helps fund future builds and videos.</p>
+    <p>&copy; <span id="yr"></span> VANquished Adventures &bull; <a href="index.html">Return to Home</a></p>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
